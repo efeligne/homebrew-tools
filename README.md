@@ -1,6 +1,6 @@
 # homebrew-tools
 
-A personal [Homebrew](https://brew.sh/) tap for macOS command-line tools.
+A personal [Homebrew](https://brew.sh/) tap for macOS command-line tools and apps.
 
 ## Available formulae
 
@@ -8,6 +8,12 @@ A personal [Homebrew](https://brew.sh/) tap for macOS command-line tools.
 | --- | --- |
 | `brightness-cli` | Prints the current display brightness as a percentage. |
 | `cm` | Generates Git commit messages from staged changes using a local MLX model. |
+
+## Available casks
+
+| Cask | Description |
+| --- | --- |
+| `mecodelibri-widgets` | Desktop widgets for macOS. Requires Apple Silicon and macOS 27.2 or later. |
 
 ## Requirements
 
@@ -27,6 +33,12 @@ brew install brightness-cli cm
 ```
 
 Homebrew builds both formulae from source.
+
+Install the prebuilt Mecodelibri Widgets app with:
+
+```sh
+brew install --cask efeligne/tools/mecodelibri-widgets
+```
 
 ## Usage
 
