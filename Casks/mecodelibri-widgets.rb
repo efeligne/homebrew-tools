@@ -1,6 +1,6 @@
 cask "mecodelibri-widgets" do
-  version "0.1.0"
-  sha256 "ccf8dcd2fb6f1bb9c1c2931e9c6950cdd82f50a90d4c1febbd510495130a7b31"
+  version "0.1.1"
+  sha256 "bb6425da0d7d4065825cc9d2c1a3e6a62678d12914bcde7d42764b0008f4d39e"
 
   url "https://github.com/efeligne/mecodelibri-widgets/releases/download/v#{version}/mecodelibri-widgets-v#{version}-macos-arm64.zip"
   name "Mecodelibri Widgets"
